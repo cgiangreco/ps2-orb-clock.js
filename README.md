@@ -2,6 +2,8 @@
 
 The seven glowing orbs of the PlayStation 2's system clock, for the browser. One small JavaScript file, no dependencies, drawn on a 2D canvas.
 
+**[Open the demo](https://cgiangreco.github.io/ps2-orb-clock.js/)**
+
 They really tell the time. The orbs circle one ring at 21, 22, 23, 24, 25, 26 and 27 laps a minute, so they form groups that follow the seconds:
 
 | Seconds | Groups |
@@ -35,7 +37,7 @@ To draw into a canvas or loop of your own:
 
 ## Demo
 
-`index.html` is the clock on a black page. Browsers don't load modules from a file opened directly, so serve the folder, for example with `npx serve`.
+[cgiangreco.github.io/ps2-orb-clock.js](https://cgiangreco.github.io/ps2-orb-clock.js/) is the clock on a black page (`index.html`). To run it yourself: browsers don't load modules from a file opened directly, so serve the folder, for example with `npx serve`.
 
 ## How close is it?
 
